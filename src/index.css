@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6a11cb;
+  /* Purple */
+  --color-secondary: #2575fc;
+  /* Blue */
+  --color-tertiary: #ffffff;
+  /* White for text */
+  --color-instagram: #e4405f;
+  --color-instagram-hover: #c13584;
+  --color-x: #000000;
+  /* X (Twitter) default black */
+  --color-x-hover: #1da1f2;
+  /* Blue hover */
+
+  --color-facebook: #1877f2;
+  --color-facebook-hover: #145dbf;
+
+  /* Button Colors */
+  --color-quote-btn: #ffffff;
+  /* White text */
+  --color-quote-btn-bg: rgba(255, 255, 255, 0.15);
+  /* Slightly transparent */
+  --color-quote-btn-hover: rgba(255, 255, 255, 0.3);
+}
